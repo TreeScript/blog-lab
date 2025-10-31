@@ -1,0 +1,9 @@
+{
+    "presets": ["next/babel"],
+    "plugins": [
+        ["styled-components", { "ssr": true, "displayName": true, "preprocess": false }]
+    ]
+}
+
+// ssr: true → 서버사이드 렌더링 시 스타일 깨짐 방지
+// displayName: true → 클래스명이 컴포넌트 이름 기반으로 UI 구성

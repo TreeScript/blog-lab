@@ -1,0 +1,30 @@
+{
+  "app": {
+    "title": "내 블로그 컨텐츠 분석",
+    "run": "분석 실행",
+    "analyzing": "분석 중...",
+    "targetBlog": "대상 블로그",
+    "desc": "네이버 블로그 주소를 입력하고 분석을 실행하세요.",
+    "pagesHint": "pages = 검색 페이지 수(대략 pages × 30개의 글 분석). 처음엔 1~3 권장.",
+    "summary": {
+      "total": "수집 글 수",
+      "analyzed": "분석 성공",
+      "avgWords": "평균 글자 수",
+      "avgImages": "평균 이미지 수",
+      "avgLinks": "평균 링크 수"
+    },
+    "table": {
+      "title": "제목",
+      "words": "글자수",
+      "images": "이미지",
+      "links": "링크",
+      "status": "상태",
+      "ok": "정상",
+      "error": "에러"
+    },
+    "locale": "언어",
+    "placeholders": {
+      "blog": "blog.naver.com/yourId"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "app": {
+    "title": "My Blog Content Analysis",
+    "run": "Run Analysis",
+    "analyzing": "Analyzing...",
+    "targetBlog": "Target Blog",
+    "desc": "Enter your Naver blog address and start the analysis.",
+    "pagesHint": "pages = number of search pages (~ pages × 30 posts). Start with 1–3.",
+    "summary": {
+      "total": "Collected Posts",
+      "analyzed": "Analyzed",
+      "avgWords": "Avg. Word Count",
+      "avgImages": "Avg. Images",
+      "avgLinks": "Avg. Links"
+    },
+    "table": {
+      "title": "Title",
+      "words": "Words",
+      "images": "Images",
+      "links": "Links",
+      "status": "Status",
+      "ok": "OK",
+      "error": "Error"
+    },
+    "locale": "Language",
+    "placeholders": {
+      "blog": "blog.naver.com/yourId"
+    }
+  }
+}
