@@ -1,3 +1,4 @@
+import { GapKey } from "@/app/[locale]/components/ui/primitives/factories/_flex"
 import { AppTheme } from "./theme"
 // 디자인 "규칙" 모음 → theme 토큰으로 해석
 
@@ -29,3 +30,15 @@ export const toneColorMap: Record<Tone, keyof AppTheme["colors"]> = {
     positive: "positive",
     negative: "negative"
 }
+
+export const sectionHeadingSize: Record<SectionSize, HeadingSize> = {
+    sm: "md",
+    md: "lg",
+    lg: "xl"
+} as const
+
+export const sectionDefaultGap: Record<SectionSize, GapKey> = {
+    sm: "sm",
+    md: "md",
+    lg: "lg"
+} as const

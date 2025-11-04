@@ -5,7 +5,10 @@ import { gapScale } from "@/styles/variants"
 
 type StringKeys<T> = Extract<keyof T, string>
 
-function createMapper<TMap extends Record<string, string>>(map: TMap, fallbackKey: StringKeys<TMap>) {
+function createMapper<TMap extends Record<string, string>>(
+    map: TMap, 
+    fallbackKey: StringKeys<TMap>
+) {
     return (key?: StringKeys<TMap>): TMap[StringKeys<TMap>] => map[(key ?? fallbackKey) as StringKeys<TMap>]
 }
 
